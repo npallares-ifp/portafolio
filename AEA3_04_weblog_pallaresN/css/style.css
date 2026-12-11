@@ -1,0 +1,93 @@
+body{
+
+background-color: #f6cdeb;
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='%23ff00cb' fill-opacity='0.4'%3E%3Cpolygon fill-rule='evenodd' points='8 4 12 6 8 8 6 12 4 8 0 6 4 4 6 0 8 4'/%3E%3C/g%3E%3C/svg%3E"); 
+text-align: center;
+font-family:"Stardos Stencil", system-ui;
+
+}
+
+.cap, .cos, .peu{
+    width:960px;
+    margin:auto;
+    overflow: hidden;
+}
+h1, h2, menu{
+    padding: 10px 20px 10px 20px;
+    margin:auto;
+    width:960px:
+}
+h1{
+    margin:auto;
+    background:white;
+    text-align: center;
+    font-size:50px;
+    font-family:inherit;
+    font-weight: 900;
+}
+h2{
+    font-size: 32px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background:pink;
+}
+
+menu{
+    font-size:20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background: pink;
+}
+
+menu{
+    font-size: 16px;
+
+}
+
+nav{
+    background:pink;
+    height:400px;
+    width:25%;
+    float:left;
+}
+main{
+    background:white;
+    height: 800px;
+    width:50%;
+    float:left;
+    text-align: center;
+    overflow-y: scroll;
+}
+aside{
+    background:pink;
+    height:400px;
+    width:25%;
+    float:left;
+}
+
+img{
+    width:100%;
+    background:grey
+}
+
+h3{
+    font-size:24px;
+    font-weight:700;
+}
+p{
+    text-align:justify;
+    font-wigheigt
+    line-height: 150%;
+}
+article{
+    margin-bottom: 48px;
+}
+li{
+    list-style-type:none;
+    padding: 15px;
+    background: white;
+}
+
+a{
+    margin:10px;
+    text-decoration: none;
+}

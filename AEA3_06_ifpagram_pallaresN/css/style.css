@@ -1,0 +1,329 @@
+body{
+    margin:0;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 14px;
+}
+.cap{
+height: 195px;
+}
+
+.stories{
+background: white;
+padding:35px;
+text-align:center;
+}
+
+.entrades{
+height:2052px;
+width:1710px;
+margin: auto;
+overflow: hidden;
+}
+
+.foto{
+    height:83px;
+    width:83px;
+    background:white;
+    border-radius: 50%;
+    background-size:100%;
+    position: relative;
+}
+
+.foto:before{
+    content:"";
+    display:block;
+    height:89px;
+    width:89px;
+    border-radius: 50%;
+    background: white;
+    opacity: 100%;
+    position: absolute;
+    top: -3px;
+    left:-3px;
+    z-index:-1;
+
+}
+
+.foto:after{
+    content:"";
+    display:block;
+    height:95px;
+    width:95px;
+    border-radius: 50%;
+    background:conic-gradient(red, blue, orange, green, yellow, red);
+    position: absolute;
+    top: -6px;
+    left:-6px;
+    z-index:-2;
+}
+
+
+.nom{
+    height:24x;
+    width:83px;
+    line-height:24px;
+    text-align: center;
+}
+
+.people{
+    height:107px;
+    width:83px;
+    display:inline-block;
+    margin: 0px 18px;
+    opacity:80%;
+}
+.people:hover{
+    opacity:100%;
+}
+
+.noa{
+background-image:url(../img/FotografiesLlistats/18noa.jpg);
+
+}
+.cristina{
+background-image:url(../img/FotografiesLlistats/02cristina.jpg) ;
+}
+.marta{
+    background-image: url(../img/FotografiesLlistats/20marta.jpg);
+}
+.paula{
+    background-image: url(../img/FotografiesLlistats/19paula.jpg);
+}
+.sanae{
+    background-image: url(../img/FotografiesLlistats/04sanae.jpg);
+}
+.natalia{
+    background-image: url(../img/FotografiesLlistats/03natalia.jpg);
+}
+.daniela{
+    background-image: url(../img/FotografiesLlistats/22daniela.jpg);
+}
+.naroa{
+    background-image: url(../img/FotografiesLlistats/01naroa.jpg);
+}
+
+
+
+.entrada{
+    height:624px;
+    width:536px;
+    margin:17px;
+    float:left;
+}
+.imatge{
+    height:536px;
+    width:536px;
+    background-color: black;
+}
+.info{
+    height:58px;
+    width:506px;
+    background-color: white;
+    padding:15px;
+}
+
+.e01 .imatge{
+    background-image: url(../img/ifpagram_13.jpg);
+}
+
+.e02 .imatge{
+    background-image: url(../img/ifpagram_15.jpg);
+}
+
+.e03 .imatge {
+    background-image: url(../img/ifpagram_17.jpg);
+}
+
+.e04 .imatge{
+    background-image: url(../img/ifpagram_22.jpg);
+}
+
+.e05 .imatge{
+    background-image: url(../img/ifpagram_23.jpg);
+}
+
+.e06 .imatge{
+    background-image: url(../img/ifpagram_24.jpg);
+}
+
+.e07 .imatge{
+    background-image: url(../img/ifpagram_29.jpg);
+}
+
+.e08 .imatge{
+    background-image: url(../img/ifpagram_30.jpg);
+}
+
+.e09 .imatge{
+    background-image: url(../img/ifpagram_31.jpg);
+}
+
+.autor{
+    height:46px;
+    width:46px;
+    border-radius:50%;
+    float:left;
+}
+.e01 .autor{
+     background-image: url(../img/FotografiesLlistats/18noa.jpg);
+     background-size: cover;
+}
+
+.e02 .autor{
+    background-image: url(../img/FotografiesLlistats/20marta.jpg);
+    background-size: cover;
+}
+
+.e03 .autor{
+    background-image:url(../img/FotografiesLlistats/02cristina.jpg) ;
+    background-size: cover;
+}
+
+.e04 .autor{
+    background-image: url(../img/FotografiesLlistats/19paula.jpg);
+    background-size: cover;
+}
+
+.e05 .autor{
+    background-image: url(../img/FotografiesLlistats/04sanae.jpg);
+    background-size: cover;
+}
+
+.e06 .autor{
+    background-image: url(../img/FotografiesLlistats/03natalia.jpg);
+    background-size: cover;
+}
+
+.e07 .autor{
+    background-image: url(../img/FotografiesLlistats/22daniela.jpg);
+    background-size: cover;
+}
+
+.e08 .autor{
+    background-image: url(../img/FotografiesLlistats/01naroa.jpg);
+    background-size: cover;
+}
+
+.e09 .autor{
+    background-image: url(../img/FotografiesLlistats/11alicia.jpg);
+    background-size: cover;
+}
+.esquerra{
+height:58px;
+width:50%;
+float:left;
+}
+
+.dreta{
+height:58px;
+width:50%;
+float:left;
+}
+.nomautor{
+margin: 0px 0px 0px 56px;
+font-weight:bold;
+height:28px;
+}
+
+.horapubli{
+margin: 0px 0px 0px 56px;
+height:28px;
+color: #aaa;
+}
+
+.hamburguesa{
+    width: 18px;
+    height:28px;
+    float:right;
+    text-align:center;
+    line-height: 18px;
+}
+
+.likes{
+    width: 18px;
+    height:18px;
+    float:right;
+    background-image:url(../img/ifpagram_cor.png);
+    background-size:cover;
+    background-position:20px;
+}
+.likes.active{
+    color:#e74c3c;
+}
+.hits{
+    width: 100px;
+    height:28px;
+    float:right;
+    text-align: right;
+    margin: 0px 5px 0px 0px;
+    line-height: 28px;
+}
+
+.principal{
+    height:28px;
+    width:200px;
+    margin:auto;
+    font-size:0;
+}
+
+.principal li{
+    width:26px;
+    height:26px;
+    margin:1px 12px;
+    display:inline-block;
+}
+
+.home{
+    background-image: url(../img/ifpagram_5.jpg.png);
+     background-size:cover;
+    background-position:0px;
+}
+
+.activity{
+  background-image: url(../img/ifpagram_5.jpg.png);
+    background-size:cover;
+    background-position:32px;  
+}
+
+.search{
+   background-image: url(../img/ifpagram_5.jpg.png);
+     background-size:cover;
+    background-position:78px;   
+}
+
+.reels{
+   background-image: url(../img/ifpagram_5.jpg.png);
+     background-size:cover;
+    background-position:150px; 
+}
+
+input{
+  visibility:hidden;
+}
+
+#agradador {
+  margin:32px 0 0 0; 
+  width:16px;
+  height:16px;  background:url(https://i.etsystatic.com/12526583/r/il/8a2e67/4907841872/il_1588xN.4907841872_ovbx.jpg);
+  background-size:16px 16px;
+  position:relative;
+}
+
+#agradador label {
+  display:block;
+  width:16px;
+  height:16px;
+  background:yellow;
+  visibility:visible;
+  position:absolute;
+  top:0;
+  left:0;
+  cursor:pointer;
+  opacity:1;
+       background:url(https://upload.wikimedia.org/wikipedia/commons/8/86/A_perfect_SVG_heart.svg);
+  background-size:16px 16px;
+}
+
+#agradador input:checked+label{
+  opacity: 0;
+}

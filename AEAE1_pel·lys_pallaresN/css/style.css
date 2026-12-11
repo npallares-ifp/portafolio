@@ -1,0 +1,257 @@
+body{
+    margin:0px;
+    background:#222;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    overflow-y: scroll;
+}
+.cos{
+    overflow: hidden;
+}
+.capçelera{
+    height:50px;
+    background-color: black;
+    color: #fff;
+    padding: 0 20px;
+    
+}
+.logo{
+    height:30px;
+    background-image: url(../img/logo.png);
+    background-repeat: no-repeat;
+    background-position:left;
+    margin-top: 5px;
+    float: left;
+}
+
+.menu {
+  float: left;
+  margin: 0;
+  padding: 0;
+}
+.documentals{
+   float: left; 
+}
+.pelicules{
+    float: left;
+}
+.series{
+    float: left;
+}
+.facebook{
+    float: left;
+}
+.twitter{
+    float: left;
+}
+.plus{
+    float: left;
+}
+
+.xarxes {
+  float: right;
+  margin: 0 20px 0 0;
+  padding: 0;
+  
+}
+
+h2 {
+  color: #FFF;
+  font-size: 22px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.esquerra1{
+    float: left;
+    margin-top:auto;
+    color:#fff;
+}
+.esquerra2{
+    float: left;
+    margin-top:auto;
+}
+.esquerra3{
+    float: left;
+    margin-top:auto;
+}
+.any{
+    font-size: small;
+    float: left;
+    margin: 0;
+    margin-right: 10px;
+}
+.tipus{
+   font-size: small; 
+   float: left;
+    margin: 0;
+}
+
+.fitxa img:hover {
+  opacity: 0.5; 
+}
+.fitxa1 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa1 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+
+.fitxa2 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa2 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa3 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa3 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa4 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa4 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa5 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa5 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa6 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa6 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa7 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa7 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa8 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa8 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa9 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa9 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa10 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa10 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa11 {
+  float: left;
+  width: 175px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa11 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa12 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa12 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa13 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa13 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa14 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa14 img {
+  width: 175px;
+  border-radius: 5px; 
+}
+.fitxa15 {
+  float: left;
+  width: 175px;
+  height:320px;
+  padding-left: 20px;    
+  padding-right: 20px;
+}
+.fitxa15 img {
+  width: 175px;
+  border-radius: 5px; 
+
+}

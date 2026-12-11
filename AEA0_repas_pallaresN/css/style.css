@@ -1,0 +1,100 @@
+body{
+    margin:0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.capçelera{
+    height:71px;
+    background-color: black;
+}
+.logo{
+    height:50px;
+    width: 250px;
+    background-image: url(../img/Vinyl-Club-Barcelona-Logo.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    margin:auto;  
+}
+input{
+    float: right;
+}
+
+
+.cos{
+    
+    width:1080px;
+    height:400px;
+    margin:auto;
+}
+.genere{
+    font-size: x-small;
+    color: rgb(56, 55, 55);
+}
+.titol{
+    color: black;
+}
+.preu{
+    font-weight: bold;
+}
+
+.vinil1{
+    width:245px;
+    height:350px;
+    margin:12.5px;
+    float: left;
+}
+.vinil1 .imatge{
+    width: 245px;
+    height: 245px;
+    background-image: url(../img/Casiopea-Euphony-DGS.jpeg);
+    background-size: 245px 245px;
+}
+.vinil2{
+    width:245px;
+    height:350px;
+    margin: 12.5px;
+    float: left;
+}
+.vinil2 .imatge{
+    width:245px;
+    height:245px;
+    background-image: url(../img/Lee-Morgan-Heres-Lee-Morgan-DGS.jpeg);
+    background-size: 245px 245px;
+}
+.vinil3{
+    width:245px;
+    height:350px;
+    margin: 12.5px;
+    float: left;
+}
+.vinil3 .imatge{
+    width:245px;
+    height:245px;
+    background-image: url(../img/Valentino-Jazz-Bazar-Carrie-Dianne-Ward-Nomads-DGS.jpeg);
+    background-size: 245px 245px;
+}
+.vinil4{
+    width:245px;
+    height:350px;
+    margin: 12.5px;
+    float: left;
+}
+.vinil4 .imatge{
+    width:245px;
+    height:245px;
+    background-image: url(../img/Virus-Agujero-Interior-DGS.jpeg);
+    background-size: 245px 245px;
+}
+.vinil5{
+    width:245px;
+    height:350px;
+    margin: 12.5px;
+    float: left;
+}
+.vinil5 .imatge{
+    width:245px;
+    height:245px;
+    background-image: url(../img/Curio-Curio-Curio-Curio-DGS.jpeg);
+    background-size: 245px 245px;
+}

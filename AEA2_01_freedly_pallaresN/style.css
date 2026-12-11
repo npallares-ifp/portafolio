@@ -1,0 +1,95 @@
+   body {background:black; 
+        margin:0px; 
+        font-family: "Helvetica", sans-serif;} 
+        div {background: yellow;}
+
+        .primer {background-color:white;
+                height:40px
+                overflow:hidden;}
+
+        .segon {background-color: #6c3;
+                background-image: url(img/img-hero-full-list.png);
+                background-repeat:no-repeat; 
+                background-size: ;
+                background-position: 400px,0cm;
+                height:550px;}
+
+        .tercer {background-color: #eeecee;
+                height:641px;
+                background-image: url(img/allinone.jpg);
+                background-repeat:no-repeat; 
+                background-size: ;
+                background-position: 400px,0cm;}
+        
+        .quart {background-color:black;
+                color:#eeecee;
+                height:550px;
+                background-image: url(img/curator-short.png);
+                background-repeat:no-repeat; 
+                background-size: ;
+                background-position: 400px,0cm;}
+        
+        .cinque {background-color: #eeecee;
+                height:550px;
+                 background-image: url(img/img-hero-full-list.png);
+                background-repeat:no-repeat; 
+                background-size: ;
+                background-position: 400px,0cm;}
+
+        .sise {background-color: #6c3;
+                height:550px;
+                background-image: url(img/mobile-share.png);
+                background-repeat:no-repeat; 
+                background-size: ;
+                background-position: 400px,0cm;}
+
+        .sete {background-color: #eeecee;
+                height:643px;
+                background-image: url(img/anywhere.png);
+                background-repeat:no-repeat; 
+                background-size: ;
+                background-position: 400px,0cm;}
+        
+        .vuite {background-color:black;
+                height:200px;
+                text-align:  center;
+                padding:20px;}
+        .prova {
+                width: 400px;
+                height: 400px;
+                background: red;
+        }
+        .petit {
+                width: 100px;
+                height:100px;
+                background: orange;
+
+
+                border:yellow solid 0px;
+
+
+
+                margin: 0px auto 0px auto;
+
+                padding-top:50px;
+         }
+                h1 {  width:350px; margin:0; padding:25px;}
+                 
+                p {  font-size: 18px; line-height:22px; width:350px; margin:0;padding:5px 25px;} 
+
+
+                a { font-size:13px; margin:20px;}
+                li {display:inline-block;padding:7px;background-color: #6c3;color:white;height:30px; border-radius:4px 50% ; }
+                ul {display:inline;}
+        
+        
+          
+
+         
+              
+                
+        
+         
+                
+                
+        
